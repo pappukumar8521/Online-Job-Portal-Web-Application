@@ -1,0 +1,228 @@
+/* Classic Job Portal Theme */
+
+:root {
+    --classic-purple: #9b59b6;
+    --classic-pink: #e8b5f0;
+    --classic-light-purple: #dac5e8;
+    --classic-border: #8b4d9e;
+    --classic-white: #ffffff;
+    --classic-text: #333333;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, var(--classic-pink) 0%, var(--classic-light-purple) 100%);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.classic-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.classic-header {
+    background: linear-gradient(90deg, var(--classic-purple) 0%, #7a3d8f 50%, var(--classic-purple) 100%);
+    padding: 10px 20px;
+    border: 2px solid var(--classic-border);
+    margin-bottom: 5px;
+}
+
+.classic-logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.classic-logo-circles {
+    display: flex;
+    gap: 5px;
+}
+
+.classic-logo-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    border: 3px solid white;
+}
+
+.circle-j {
+    background-color: #6b9f3e;
+}
+
+.circle-p {
+    background-color: #5ba3d0;
+}
+
+.circle-s {
+    background-color: #d64545;
+}
+
+.classic-title {
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--classic-purple);
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.3);
+    margin: 0;
+}
+
+.classic-title .purple {
+    color: var(--classic-purple);
+}
+
+.classic-title .green {
+    color: #7cb342;
+}
+
+.classic-title .red {
+    color: #d64545;
+}
+
+.classic-nav {
+    background-color: var(--classic-light-purple);
+    border: 2px solid var(--classic-border);
+    display: flex;
+    justify-content: space-around;
+    padding: 8px 0;
+    margin-bottom: 5px;
+}
+
+.classic-nav-item {
+    color: var(--classic-text);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 15px;
+    transition: background-color 0.3s;
+}
+
+.classic-nav-item:hover {
+    background-color: var(--classic-purple);
+    color: white;
+}
+
+.classic-three-column {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.classic-panel {
+    background-color: white;
+    border: 2px solid var(--classic-border);
+    padding: 15px;
+    min-height: 200px;
+}
+
+.classic-panel-header {
+    background-color: var(--classic-light-purple);
+    padding: 8px;
+    text-align: center;
+    font-weight: bold;
+    margin: -15px -15px 15px -15px;
+    border-bottom: 2px solid var(--classic-border);
+}
+
+.classic-form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.classic-form-label {
+    flex: 0 0 120px;
+    text-align: right;
+    padding-right: 10px;
+    font-weight: bold;
+}
+
+.classic-form-input,
+.classic-form-select,
+.classic-form-textarea {
+    flex: 1;
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.classic-form-textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+.classic-btn {
+    background-color: var(--classic-light-purple);
+    border: 2px solid var(--classic-border);
+    padding: 6px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.classic-btn:hover {
+    background-color: var(--classic-purple);
+    color: white;
+}
+
+.classic-link {
+    color: var(--classic-purple);
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.classic-link:hover {
+    color: var(--classic-border);
+}
+
+.classic-footer {
+    background-color: var(--classic-light-purple);
+    border: 2px solid var(--classic-border);
+    text-align: center;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.classic-search-box {
+    background-color: white;
+    border: 2px solid var(--classic-border);
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.classic-search-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.classic-search-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.classic-btn-small {
+    padding: 4px 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 968px) {
+    .classic-three-column {
+        grid-template-columns: 1fr;
+    }
+
+    .classic-title {
+        font-size: 32px;
+    }
+}

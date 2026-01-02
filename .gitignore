@@ -1,0 +1,9 @@
+# Job Portal Web Application
+
+## Project Overview
+node_modules/
+frontend/node_modules/
+backend/target/
+*.log
+.env
+.DS_Store
